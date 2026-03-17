@@ -1,0 +1,22 @@
+# Java class files
+*.class
+
+# Maven target folder
+/target/
+
+# Eclipse/IntelliJ files
+/.idea/
+/*.iml
+/.classpath
+/.project
+/.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Spring Boot extra files
+spring-boot-devtools.properties
